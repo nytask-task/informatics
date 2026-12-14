@@ -1,15 +1,16 @@
 
 body {
 background-color: lightpink;
-font-family: Arial, sans-serif;
+font-family: "Times New Roman", sans-serif;
 }
 
 .my-work {
-padding: 20px;
+padding: 50px;
 }
 
 .work-card {
 background-color: white;
 padding: 20px;
-margin: 20px;
+margin: 15px;
 border-radius: 10px;
+
