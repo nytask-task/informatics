@@ -13,4 +13,9 @@ background-color: white;
 padding: 20px;
 margin: 15px;
 border-radius: 10px;
-
+}
+.work-card img {
+  width: 500px;
+  padding: 20px;
+  height: auto ;
+  }
