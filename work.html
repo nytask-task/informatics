@@ -19,7 +19,6 @@ patterns, shapes, and colors. This was one of the pieces I worked hard on throug
 </p>
       </div>
         
-        
 <div class="work-card">
     <h2>My Strudel Composition</h2>
 
@@ -27,13 +26,20 @@ patterns, shapes, and colors. This was one of the pieces I worked hard on throug
         This is my Strudel Composition, where I got to create a music composition through coding. I was able to develop rhythmic patterns and combine different sound tracks to make my own tune!
     </p>
 
-    <iframe
-        src="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKCgovL3NvbmcgCgpkcnVtczogCnNvdW5kKCI8W2JkIH4gc2QgfiBiZCB%2BIHNkXSBbYmQgfiBbYmRdIFtzZCB%2BIGJkIH5dXT4gIikKCmhhdHM6CnNvdW5kKCI8W2hoITNdIFtoaCEgb2hdIFsgaGggb2ggb2ggaGghN10gW1t%2BIH4gaGggb2hoaCAgfiB%2BIG9oXV0%2BIikuc291bmQoInNsZWlnaGJlbGxzIikKCmJhc3M6IApub3RlKCI8W0M0IEE0IEc0IEM1XSBbIEQgW0Q0IEY0IEE0IEQ1XV0%2BIikudHJhbnNwb3NlKC03KQoKSGlnaDoKbm90ZSgiMSAyIDMqMiA0IFsgNSA2XSA4IDMgWzggMTJdIikuc291bmQoImdtX2NlbGxvIikKCk1lbG9keToKbm90ZSgiPFtDIEEgQiB%2BIEYgRSBHIH5dIFsgRSBGIEEgfiBCIEQgRSBCXSBbIEEgQiBCIEcgfiBFIEIgQSB%2BIEMgQyBBXSBCIEE%2BIikuc291bmQoImdtX2ZpZGRsZSIpLnN1YigxMikKCkxvdzoKbm90ZSgiPEMzIEUzIEczIEM0IFtFMyBDMyBEM10gfiBFMyBCNCBBMyBDMyBHMiB%2BIEMzIH4gRTM%2BIikuc291bmQoImdtX2Z4X2JyaWdodG5lc3MiKS5nYWluKDAuNSkucm9vbSgwLjUpCgoK"
-        width="100%"
-        height="400"
-        title="My Strudel Composition"
-        loading="lazy">
-    </iframe>
+    <script src="https://unpkg.com/@strudel/embed@latest"></script>
+
+    <strudel-repl>
+        <!--
+        stack(
+            sound("bd ~ sd ~ bd ~ sd ~"),
+            sound("hh*8").gain(0.5),
+            sound("sleighbells").gain(0.3),
+            note("c2 a2 g2 c3").sound("gm_acoustic_bass"),
+            note("c4 a4 b4 f4 e4 g4").sound("gm_fiddle"),
+            note("c3 e3 g3 c4").sound("gm_cello").gain(0.5)
+        )
+        -->
+    </strudel-repl>
 </div>
 
 <div class="work-card">
@@ -50,8 +56,7 @@ patterns, shapes, and colors. This was one of the pieces I worked hard on throug
     <img src="02_ratings_over_time.png" alt="Gilmore Girls Ratings Over Time">
 
     <h2>R Image 3</h2>
-    <img src="03_summary_words.png" alt="Gilmore Girls Episode Summary Words">
+    <img src="03_summary_words.png" alt="Gilmore Girls Summary Words">
 </div>
-
 
 
